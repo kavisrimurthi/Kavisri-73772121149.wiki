@@ -1,6 +1,8 @@
 **Q1: Virtualization :**
 
   1.Download and install Virtual Box  
+
+![](<img width="958" alt="virtual box install" src="https://github.com/kavisrimurthi/Kavisri-73772121149/assets/151020665/041539fb-eef4-4127-9981-04ff8838e76c">)
   2.Download the Ubuntu VM from osboxes.org (https://www.osboxes.org/)
   3. Import the Ubuntu VM in the virtual box by creating a new VM
 
